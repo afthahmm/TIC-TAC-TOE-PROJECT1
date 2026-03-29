@@ -15,8 +15,8 @@ python tictactoe-Project.py
 
 ## Screenshots
 ## Screenshots
-![Game Screen](screenshots/game_screen.png)
-![Win Screen](screenshots/win_screen.png)
+![Game Screen](game_screen.png)
+![Win Screen](win_screen.png)
 
 ## Author
 Afthah Bin Rafi
