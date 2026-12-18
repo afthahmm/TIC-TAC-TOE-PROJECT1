@@ -2,7 +2,7 @@
 This repository contains python based interactive Tic-Tac-Toe game.
 Running Tic-Tac-Toe:
 ```bash
-git clone https://github.com/afthahmm590-png/TIC-TAC-TOE-PROJECT1.git
+git clone (https://afthahmm.github.io/TIC-TAC-TOE-PROJECT1/)
 cd TIC-TAC-TOE-PROJECT1/
 python tictactoe-Project.py
 ```
