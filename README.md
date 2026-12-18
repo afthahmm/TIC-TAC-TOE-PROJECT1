@@ -19,4 +19,4 @@ python tictactoe-Project.py
 ![Win Screen](win_screen.png)
 
 ## Author
-Afthah Bin Rafi
+Afthah MM
